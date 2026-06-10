@@ -72,7 +72,24 @@ content:"";position:absolute;left:-5px;top:-4px;
 width:12px;height:12px;border-radius:50%;background:white;
 box-shadow:0 0 10px white,0 0 25px white,0 0 40px #8ecfff;
 }
+.pagina{
+    animation:resplandor 4s ease-in-out infinite;
+}
 
+@keyframes resplandor{
+
+    0%,100%{
+        box-shadow:
+        0 10px 40px rgba(0,0,0,.4),
+        0 0 20px rgba(255,255,255,.05);
+    }
+
+    50%{
+        box-shadow:
+        0 10px 40px rgba(0,0,0,.4),
+        0 0 40px rgba(255,255,255,.15);
+    }
+}
 @media(max-width:500px){
 .libro{width:90vw;height:70vh}
 .texto{font-size:1rem}
